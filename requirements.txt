@@ -1,0 +1,2 @@
+# Zero mandatory third-party packages — runs on pure Python 3.12 standard library!
+# Optional: no extra installs needed for Gemini REST, Telegram Bot API, or Meta IG Graph API.
