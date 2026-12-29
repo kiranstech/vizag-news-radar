@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T06:51:49.575826+00:00",
+    "generated_at": "2026-12-29T06:55:29.361230+00:00",
     "interval_minutes": 30,
     "ai_mode": "rule-based",
     "total_sources": 11,
-    "new_count": 0,
+    "new_count": 3,
     "telegram_sent": 0,
     "source_status": [
       {
@@ -45,7 +45,7 @@
       {
         "name": "Yo! Vizag (Events & Local)",
         "ok": true,
-        "count": 10
+        "count": 9
       },
       {
         "name": "YouTube - Vizag News Videos",
@@ -118,6 +118,24 @@
       "is_breaking": false,
       "ig_hook": "VIZAG TRAFFIC/CIVIC: Andhra University to Host Global Power Tech Conference in 2027",
       "ig_caption": "VIZAG TRAFFIC/CIVIC: Andhra University to Host Global Power Tech Conference in 2027\n\nAndhra University to Host Global Power Tech Conference in 2027\n\nSave & share with someone in Vizag who needs to know!\nSource: Yo Vizag\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
+    },
+    {
+      "id": "9b3fa4ece863c639",
+      "title": "విశాఖ సిరీస్ కాజల్‌కు ప్లస్ అవుతుందా",
+      "summary": "",
+      "source": "Gulte",
+      "source_type": "news",
+      "lang": "te",
+      "category": "General",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHRVc0piZnNvWFdnWXUzZE1VUnhwR21XS0dQN1lxbV9uSFNSSHpMNlg4WjdpRnZQUEl5MEwtX2xpSnZGbTZIT2ZtT2NhQWFCLXFhY1JBQ1hRUVNhcWJqTlJSSmQ4Vm1NblQ5Vk5tMllQX2V2blhTRElsT19RUEZBOGxB0gGHAUFVX3lxTE1YZjNxTWxZZkNRdUZBU3hITnRQdDVYZkNVNEsxcnhtUUxmNEtOUVRRT0czRzIxRUMzRTFVOVc1dzItQUJweWMtTG1GQkx5VlFXNnJUaTlDV3pGLXJGUFFQZmNVb1RLYW4wcmI5YnBoaGIyejdOcm5sQXVqeUFza1dDSHVzQjJuMA?oc=5",
+      "image_url": "",
+      "media_label": "Article",
+      "published_at": "2026-12-29T05:44:00+00:00",
+      "is_new": true,
+      "score": 6,
+      "is_breaking": false,
+      "ig_hook": "VIZAG GENERAL: విశాఖ సిరీస్ కాజల్‌కు ప్లస్ అవుతుందా",
+      "ig_caption": "VIZAG GENERAL: విశాఖ సిరీస్ కాజల్‌కు ప్లస్ అవుతుందా\n\nవిశాఖ సిరీస్ కాజల్‌కు ప్లస్ అవుతుందా\n\nSave & share with someone in Vizag who needs to know!\nSource: Gulte\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
     },
     {
       "id": "fb183fd260242119",
@@ -1308,6 +1326,24 @@
       "ig_caption": "VIZAG TOURISM: విశాఖ ఉత్సవాలకు ముమ్మర ఏర్పాట్లు - 145 స్టాళ్లతో కొత్త శోభను సంతరించుకోనున్న ఆర్కే బీచ్\n\nవిశాఖ ఉత్సవాలకు ముమ్మర ఏర్పాట్లు - 145 స్టాళ్లతో కొత్త శోభను సంతరించుకోనున్న ఆర్కే బీచ్\n\nSave & share with someone in Vizag who needs to know!\nSource: ETV Bharat\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
     },
     {
+      "id": "c97fd121d6f8cc57",
+      "title": "Lift Run Shoot. Vivanta Visakhapatnam Shoot. #prateekswadesh",
+      "summary": "",
+      "source": "YouTube",
+      "source_type": "video",
+      "lang": "te",
+      "category": "General",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PLVZwN19QVTRLck9NSFoyVWdjeGJDUjN0NURsdjMybnE3VnU1TFNKQWdMc1N5YS1iYUdhVVAzelBXaExzTjFyc01KNWtKUjNWYmJwZg?oc=5",
+      "image_url": "",
+      "media_label": "Video",
+      "published_at": "2026-12-28T07:45:38+00:00",
+      "is_new": true,
+      "score": 6,
+      "is_breaking": false,
+      "ig_hook": "VIZAG VIDEO UPDATE: Lift Run Shoot. Vivanta Visakhapatnam Shoot. #prateekswadesh",
+      "ig_caption": "VIZAG VIDEO UPDATE: Lift Run Shoot. Vivanta Visakhapatnam Shoot. #prateekswadesh\n\nLift Run Shoot. Vivanta Visakhapatnam Shoot. #prateekswadesh\n\nCheck the source clip & credit the reporter before reposting.\nSource: YouTube\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
+    },
+    {
       "id": "5df37675b93d1304",
       "title": "Vizag’s Ricky Bhui hopes to make a splash",
       "summary": "",
@@ -1974,6 +2010,24 @@
       "ig_caption": "TRENDING IN VIZAG: Over the last three days, Vizag has witnessed a huge tourist rush, with visitors from diff\n\nOver the last three days, Vizag has witnessed a huge tourist rush, with visitors from different states arriving to explore the city’s popular attractions. With Christmas holidays and the weekend addi…\n\nReview original IG post & collaborate/credit the creator.\nSource: Instagram\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
     },
     {
+      "id": "806c860e481c77cc",
+      "title": "Chandigarh Municipal Election Results🔴2026 LIVE : బీజేపీకి ఎదురుదెబ్బ | Big Shock TO BJP | Its UTV",
+      "summary": "",
+      "source": "YouTube",
+      "source_type": "video",
+      "lang": "te",
+      "category": "Politics",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FOWRJd2ZOZjVrek1SNnlVMW9lYTZGeFpFaEdlY3NDMUpNU2c2SGxJRE4zZXpLRGdyeFpLLWtVUHN3ejUxUlVNTjV3MzR2REFGakFzQUFR?oc=5",
+      "image_url": "",
+      "media_label": "Video",
+      "published_at": "2026-12-27T08:57:51+00:00",
+      "is_new": true,
+      "score": 9,
+      "is_breaking": true,
+      "ig_hook": "VIZAG VIDEO UPDATE: Chandigarh Municipal Election Results🔴2026 LIVE : బీజేపీకి ఎదురుదెబ్బ | Big Shock TO BJP |",
+      "ig_caption": "VIZAG VIDEO UPDATE: Chandigarh Municipal Election Results🔴2026 LIVE : బీజేపీకి ఎదురుదెబ్బ | Big Shock TO BJP |\n\nChandigarh Municipal Election Results🔴2026 LIVE : బీజేపీకి ఎదురుదెబ్బ | Big Shock TO BJP | Its UTV\n\nCheck the source clip & credit the reporter before reposting.\nSource: YouTube\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
+    },
+    {
       "id": "fa8bc0f04250f159",
       "title": "THE WAIT IS OVER! 🤩 VIZAG’S ICONIC RUSHIKONDA PALACE OPENS TO PUBLIC! Ticket Price: Adults: ₹100 | Kids ₹50 Timings: 10am - 6pm #rushikondapalace #ysjagan #narachandrababunaidu #pawankalyan #rushikon…",
       "summary": "",
@@ -2170,60 +2224,6 @@
       "is_breaking": false,
       "ig_hook": "VIZAG TOURISM: Rushikonda buildings to open to public from December 27",
       "ig_caption": "VIZAG TOURISM: Rushikonda buildings to open to public from December 27\n\nRushikonda buildings to open to public from December 27\n\nSave & share with someone in Vizag who needs to know!\nSource: The Hindu - Visakhapatnam\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
-    },
-    {
-      "id": "eff2db15f6bba4f0",
-      "title": "Are air pollution levels in Vizag more hazardous than in Delhi? NO, NOT ANYMORE! All credit goes to AP Deputy CM @pawankalyan garu for his outstanding leadership and guidance in bringing Vizag's air…",
-      "summary": "",
-      "source": "X",
-      "source_type": "x",
-      "lang": "en",
-      "category": "Politics",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWaE1kZ3ZzRHJOUDNiblFzNmM2cUxsc0ZGaHhYT2t2dllXMzRPOTBnMzhtXzJSLXVoRWZpc2lYajFiazNKMVhoSnJBMHpXOGFpZjh5SjBHRk10el9QckFMVUJ4d0NDU2lwMV9CT0R3?oc=5",
-      "image_url": "",
-      "media_label": "Article",
-      "published_at": "2026-12-26T16:34:18+00:00",
-      "is_new": false,
-      "score": 5,
-      "is_breaking": false,
-      "ig_hook": "VIZAG POLITICS: Are air pollution levels in Vizag more hazardous than in Delhi? NO, NOT ANYMORE! All credi",
-      "ig_caption": "VIZAG POLITICS: Are air pollution levels in Vizag more hazardous than in Delhi? NO, NOT ANYMORE! All credi\n\nAre air pollution levels in Vizag more hazardous than in Delhi? NO, NOT ANYMORE! All credit goes to AP Deputy CM @pawankalyan garu for his outstanding leadership and guidance in bringing Vizag's air…\n\nSave & share with someone in Vizag who needs to know!\nSource: X\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
-    },
-    {
-      "id": "59733e02814002a6",
-      "title": "22 years on, tsunami memories linger along Visakhapatnam coast",
-      "summary": "Fishing community observes anniversary with rituals, offering milk and flowers to Goddess Gangamma",
-      "source": "The Hindu - Visakhapatnam",
-      "source_type": "news",
-      "lang": "en",
-      "category": "General",
-      "url": "https://www.thehindu.com/news/cities/Visakhapatnam/22-years-on-tsunami-memories-linger-along-visakhapatnam-coast/article71859705.ece",
-      "image_url": "https://th-i.thgim.com/public/incoming/9s03g0/article71859814.ece/alternates/LANDSCAPE_1200/VSP27_Gangamma%20jatara%207.JPG",
-      "media_label": "Article",
-      "published_at": "2026-12-26T15:37:20+00:00",
-      "is_new": false,
-      "score": 6,
-      "is_breaking": false,
-      "ig_hook": "VIZAG GENERAL: 22 years on, tsunami memories linger along Visakhapatnam coast",
-      "ig_caption": "VIZAG GENERAL: 22 years on, tsunami memories linger along Visakhapatnam coast\n\nFishing community observes anniversary with rituals, offering milk and flowers to Goddess Gangamma\n\nSave & share with someone in Vizag who needs to know!\nSource: The Hindu - Visakhapatnam\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
-    },
-    {
-      "id": "0e9060dcc9fe3b05",
-      "title": "Three killed in separate road accidents in Anakapalli district",
-      "summary": "",
-      "source": "The Hindu - Visakhapatnam",
-      "source_type": "news",
-      "lang": "en",
-      "category": "Traffic/Civic",
-      "url": "https://www.thehindu.com/news/cities/Visakhapatnam/three-killed-in-separate-road-accidents-in-anakapalli-district/article71859737.ece",
-      "image_url": "",
-      "media_label": "Article",
-      "published_at": "2026-12-26T15:18:27+00:00",
-      "is_new": false,
-      "score": 9,
-      "is_breaking": true,
-      "ig_hook": "VIZAG TRAFFIC/CIVIC: Three killed in separate road accidents in Anakapalli district",
-      "ig_caption": "VIZAG TRAFFIC/CIVIC: Three killed in separate road accidents in Anakapalli district\n\nThree killed in separate road accidents in Anakapalli district\n\nSave & share with someone in Vizag who needs to know!\nSource: The Hindu - Visakhapatnam\n\n#Vizag #Visakhapatnam #VizagNews #VizagUpdates #AndhraPradesh #CityOfDestiny"
     }
   ]
 }
